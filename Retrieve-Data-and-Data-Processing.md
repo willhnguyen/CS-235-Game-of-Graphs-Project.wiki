@@ -3,7 +3,7 @@ The data provided in under the `./data/raw/` folder were retrieved from the foll
 
 * CO2 Emissions per Country: https://data.worldbank.org/indicator/EN.ATM.CO2E.PP.GD
 * GDP per Country: https://data.worldbank.org/indicator/NY.GDP.PCAP.KD.ZG
-* Climate Change: http://germanwatch.org/en/14639
+* Climate Change: https://data.worldbank.org/topic/climate-change
 
 ## Data Processing
 The scripts to process the files are found under the `./preprocess/` folder. The `run.sh` script runs all the necessary scripts to generate the data found under the `./data/json/` folder.
